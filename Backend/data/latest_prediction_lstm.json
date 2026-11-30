@@ -1,53 +1,53 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T07:08:11Z",
+    "generated_at": "2026-11-30T07:57:05Z",
     "model_version": "unknown",
     "model_id": "lstm",
-    "data_as_of": "2026-11-28"
+    "data_as_of": "2026-11-29"
   },
   "current": {
-    "price": 59323.2,
-    "fng_score": -0.8,
+    "price": 59953.9,
+    "fng_score": -0.78,
     "fng_label": "Extreme Fear",
     "nlp_sentiment": 0.2076,
     "nlp_status": "fallback_7d_avg"
   },
   "predictions": {
     "y1": {
-      "target_date": "2026-11-29",
-      "predicted_log_return": -0.016907,
-      "predicted_price": 58328.64,
-      "price_change_pct": -1.6907,
+      "target_date": "2026-11-30",
+      "predicted_log_return": -0.012334,
+      "predicted_price": 59219.0,
+      "price_change_pct": -1.2334,
       "direction": "DOWN",
-      "confidence": 0.6055,
-      "range_low": 56943.75,
-      "range_high": 59747.22
+      "confidence": 0.5761,
+      "range_low": 57797.63,
+      "range_high": 60675.32
     },
     "y7": {
-      "target_date": "2026-12-05",
-      "predicted_log_return": -0.098188,
-      "predicted_price": 53775.21,
-      "price_change_pct": -9.8188,
+      "target_date": "2026-12-06",
+      "predicted_log_return": -0.097391,
+      "predicted_price": 54390.24,
+      "price_change_pct": -9.7391,
       "direction": "DOWN",
       "confidence": 0.9,
-      "range_low": 50462.82,
-      "range_high": 57305.01
+      "range_low": 51004.16,
+      "range_high": 58001.11
     },
     "y30": {
-      "target_date": "2026-12-28",
-      "predicted_log_return": -0.084064,
-      "predicted_price": 54540.11,
-      "price_change_pct": -8.4064,
+      "target_date": "2026-12-29",
+      "predicted_log_return": -0.08767,
+      "predicted_price": 54921.54,
+      "price_change_pct": -8.767,
       "direction": "DOWN",
       "confidence": 0.9,
-      "range_low": 47814.18,
-      "range_high": 62212.15
+      "range_low": 48078.67,
+      "range_high": 62738.33
     }
   },
   "signal": {
-    "action": "STRONG_SELL",
-    "strength": "STRONG",
-    "reasoning": "Model predicts -1.7% with bearish sentiment"
+    "action": "HOLD",
+    "strength": "LOW_CONFIDENCE",
+    "reasoning": "Model confidence 58% below threshold \u2014 waiting for clearer signal"
   },
   "key_drivers": [
     {
