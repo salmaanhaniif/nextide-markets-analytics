@@ -19631,6 +19631,91 @@
       "rolling_da_14d": 0.3571,
       "status": "alert"
     },
+    "actual_direction_y1": "DOWN",
+    "actual_price_y1": 43027.7
+  },
+  {
+    "meta": {
+      "generated_at": "2026-12-06T07:15:03Z",
+      "model_version": "unknown",
+      "model_id": "lstm",
+      "data_as_of": "2026-12-05"
+    },
+    "current": {
+      "price": 43027.7,
+      "fng_score": -0.82,
+      "fng_label": "Extreme Fear",
+      "nlp_sentiment": 0.2076,
+      "nlp_status": "fallback_7d_avg"
+    },
+    "predictions": {
+      "y1": {
+        "target_date": "2026-12-06",
+        "predicted_log_return": -0.015223,
+        "predicted_price": 42377.63,
+        "price_change_pct": -1.5223,
+        "direction": "DOWN",
+        "confidence": 0.561,
+        "range_low": 40821.41,
+        "range_high": 43993.17
+      },
+      "y7": {
+        "target_date": "2026-12-12",
+        "predicted_log_return": -0.093705,
+        "predicted_price": 39178.94,
+        "price_change_pct": -9.3705,
+        "direction": "DOWN",
+        "confidence": 0.8757,
+        "range_low": 35486.47,
+        "range_high": 43255.62
+      },
+      "y30": {
+        "target_date": "2027-01-04",
+        "predicted_log_return": -0.099001,
+        "predicted_price": 38972.0,
+        "price_change_pct": -9.9001,
+        "direction": "DOWN",
+        "confidence": 0.8969,
+        "range_low": 31750.84,
+        "range_high": 47835.49
+      }
+    },
+    "signal": {
+      "action": "HOLD",
+      "strength": "LOW_CONFIDENCE",
+      "reasoning": "Model confidence 56% below threshold \u2014 waiting for clearer signal"
+    },
+    "key_drivers": [
+      {
+        "feature": "technical_sequence",
+        "importance": 0.62,
+        "label": "Technical Sequence (Conv-LSTM)"
+      },
+      {
+        "feature": "fng_score",
+        "importance": 0.148,
+        "label": "Fear & Greed Score"
+      },
+      {
+        "feature": "nlp_sentiment_score",
+        "importance": 0.112,
+        "label": "News Sentiment (NLP)"
+      },
+      {
+        "feature": "fng_7d_avg",
+        "importance": 0.074,
+        "label": "Sentiment 7-Day Avg"
+      },
+      {
+        "feature": "fng_momentum",
+        "importance": 0.046,
+        "label": "Sentiment Momentum"
+      }
+    ],
+    "model_health": {
+      "rolling_da_14d": 0.3571,
+      "status": "alert"
+    },
     "actual_direction_y1": null,
     "actual_price_y1": null
   }
