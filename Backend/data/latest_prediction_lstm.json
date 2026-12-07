@@ -1,47 +1,47 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T07:15:03Z",
+    "generated_at": "2026-12-07T07:50:20Z",
     "model_version": "unknown",
     "model_id": "lstm",
-    "data_as_of": "2026-12-05"
+    "data_as_of": "2026-12-06"
   },
   "current": {
-    "price": 43027.7,
-    "fng_score": -0.82,
+    "price": 46385.8,
+    "fng_score": -0.84,
     "fng_label": "Extreme Fear",
     "nlp_sentiment": 0.2076,
     "nlp_status": "fallback_7d_avg"
   },
   "predictions": {
     "y1": {
-      "target_date": "2026-12-06",
-      "predicted_log_return": -0.015223,
-      "predicted_price": 42377.63,
-      "price_change_pct": -1.5223,
+      "target_date": "2026-12-07",
+      "predicted_log_return": -0.0167,
+      "predicted_price": 45617.57,
+      "price_change_pct": -1.67,
       "direction": "DOWN",
-      "confidence": 0.561,
-      "range_low": 40821.41,
-      "range_high": 43993.17
+      "confidence": 0.5609,
+      "range_low": 43780.54,
+      "range_high": 47531.67
     },
     "y7": {
-      "target_date": "2026-12-12",
-      "predicted_log_return": -0.093705,
-      "predicted_price": 39178.94,
-      "price_change_pct": -9.3705,
+      "target_date": "2026-12-13",
+      "predicted_log_return": -0.093177,
+      "predicted_price": 42258.97,
+      "price_change_pct": -9.3177,
       "direction": "DOWN",
-      "confidence": 0.8757,
-      "range_low": 35486.47,
-      "range_high": 43255.62
+      "confidence": 0.84,
+      "range_low": 37904.4,
+      "range_high": 47113.8
     },
     "y30": {
-      "target_date": "2027-01-04",
-      "predicted_log_return": -0.099001,
-      "predicted_price": 38972.0,
-      "price_change_pct": -9.9001,
+      "target_date": "2027-01-05",
+      "predicted_log_return": -0.100237,
+      "predicted_price": 41961.67,
+      "price_change_pct": -10.0237,
       "direction": "DOWN",
-      "confidence": 0.8969,
-      "range_low": 31750.84,
-      "range_high": 47835.49
+      "confidence": 0.8658,
+      "range_low": 33502.63,
+      "range_high": 52556.53
     }
   },
   "signal": {
