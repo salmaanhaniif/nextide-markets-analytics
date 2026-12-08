@@ -1,47 +1,47 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T07:50:17Z",
+    "generated_at": "2026-12-08T10:48:13Z",
     "model_version": "unknown",
     "model_id": "xgboost",
-    "data_as_of": "2026-12-06"
+    "data_as_of": "2026-12-07"
   },
   "current": {
-    "price": 46385.8,
-    "fng_score": -0.84,
+    "price": 47400.0,
+    "fng_score": -0.88,
     "fng_label": "Extreme Fear",
     "nlp_sentiment": 0.2076,
     "nlp_status": "fallback_7d_avg"
   },
   "predictions": {
     "y1": {
-      "target_date": "2026-12-07",
-      "predicted_log_return": 0.004321,
-      "predicted_price": 46586.66,
-      "price_change_pct": 0.4321,
-      "direction": "UP",
-      "confidence": 0.5158,
-      "range_low": 44710.61,
-      "range_high": 48541.43
+      "target_date": "2026-12-08",
+      "predicted_log_return": -0.006384,
+      "predicted_price": 47098.36,
+      "price_change_pct": -0.6384,
+      "direction": "DOWN",
+      "confidence": 0.523,
+      "range_low": 45179.96,
+      "range_high": 49098.23
     },
     "y7": {
-      "target_date": "2026-12-13",
-      "predicted_log_return": 0.018197,
-      "predicted_price": 47237.59,
-      "price_change_pct": 1.8197,
+      "target_date": "2026-12-14",
+      "predicted_log_return": 0.013096,
+      "predicted_price": 48024.81,
+      "price_change_pct": 1.3096,
       "direction": "UP",
-      "confidence": 0.5664,
-      "range_low": 42370.0,
-      "range_high": 52664.38
+      "confidence": 0.5472,
+      "range_low": 43021.28,
+      "range_high": 53610.27
     },
     "y30": {
-      "target_date": "2027-01-05",
+      "target_date": "2027-01-06",
       "predicted_log_return": 0.021234,
-      "predicted_price": 47381.31,
+      "predicted_price": 48417.27,
       "price_change_pct": 2.1234,
       "direction": "UP",
-      "confidence": 0.5775,
-      "range_low": 37829.72,
-      "range_high": 59344.56
+      "confidence": 0.5766,
+      "range_low": 38555.07,
+      "range_high": 60802.17
     }
   },
   "signal": {
@@ -77,7 +77,7 @@
     }
   ],
   "model_health": {
-    "rolling_da_14d": 0.3571,
+    "rolling_da_14d": 0.4286,
     "status": "alert"
   }
 }
