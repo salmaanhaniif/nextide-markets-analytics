@@ -1,53 +1,53 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T10:48:16Z",
+    "generated_at": "2026-12-09T11:02:42Z",
     "model_version": "unknown",
     "model_id": "lstm",
-    "data_as_of": "2026-12-07"
+    "data_as_of": "2026-12-08"
   },
   "current": {
-    "price": 47400.0,
-    "fng_score": -0.88,
+    "price": 47285.0,
+    "fng_score": -0.86,
     "fng_label": "Extreme Fear",
     "nlp_sentiment": 0.2076,
     "nlp_status": "fallback_7d_avg"
   },
   "predictions": {
     "y1": {
-      "target_date": "2026-12-08",
-      "predicted_log_return": -0.021789,
-      "predicted_price": 46378.39,
-      "price_change_pct": -2.1789,
+      "target_date": "2026-12-09",
+      "predicted_log_return": -0.027476,
+      "predicted_price": 46003.5,
+      "price_change_pct": -2.7476,
       "direction": "DOWN",
-      "confidence": 0.5786,
-      "range_low": 44489.31,
-      "range_high": 48347.69
+      "confidence": 0.5989,
+      "range_low": 44126.66,
+      "range_high": 47960.17
     },
     "y7": {
-      "target_date": "2026-12-14",
-      "predicted_log_return": -0.093468,
-      "predicted_price": 43170.35,
-      "price_change_pct": -9.3468,
+      "target_date": "2026-12-15",
+      "predicted_log_return": -0.094236,
+      "predicted_price": 43032.56,
+      "price_change_pct": -9.4236,
       "direction": "DOWN",
-      "confidence": 0.8371,
-      "range_low": 38672.59,
-      "range_high": 48191.22
+      "confidence": 0.8394,
+      "range_low": 38542.16,
+      "range_high": 48046.12
     },
     "y30": {
-      "target_date": "2027-01-06",
-      "predicted_log_return": -0.099976,
-      "predicted_price": 42890.34,
-      "price_change_pct": -9.9976,
+      "target_date": "2027-01-07",
+      "predicted_log_return": -0.101539,
+      "predicted_price": 42719.44,
+      "price_change_pct": -10.1539,
       "direction": "DOWN",
-      "confidence": 0.8606,
-      "range_low": 34153.93,
-      "range_high": 53861.48
+      "confidence": 0.8657,
+      "range_low": 34005.06,
+      "range_high": 53667.02
     }
   },
   "signal": {
     "action": "HOLD",
     "strength": "LOW_CONFIDENCE",
-    "reasoning": "Model confidence 58% below threshold \u2014 waiting for clearer signal"
+    "reasoning": "Model confidence 60% below threshold \u2014 waiting for clearer signal"
   },
   "key_drivers": [
     {
@@ -77,7 +77,7 @@
     }
   ],
   "model_health": {
-    "rolling_da_14d": 0.4286,
-    "status": "alert"
+    "rolling_da_14d": 0.5,
+    "status": "good"
   }
 }
