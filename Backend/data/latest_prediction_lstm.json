@@ -1,47 +1,47 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T11:02:42Z",
+    "generated_at": "2026-12-10T14:16:31Z",
     "model_version": "unknown",
     "model_id": "lstm",
-    "data_as_of": "2026-12-08"
+    "data_as_of": "2026-12-09"
   },
   "current": {
-    "price": 47285.0,
-    "fng_score": -0.86,
+    "price": 50430.0,
+    "fng_score": -0.9,
     "fng_label": "Extreme Fear",
     "nlp_sentiment": 0.2076,
     "nlp_status": "fallback_7d_avg"
   },
   "predictions": {
     "y1": {
-      "target_date": "2026-12-09",
-      "predicted_log_return": -0.027476,
-      "predicted_price": 46003.5,
-      "price_change_pct": -2.7476,
+      "target_date": "2026-12-10",
+      "predicted_log_return": -0.028082,
+      "predicted_price": 49033.54,
+      "price_change_pct": -2.8082,
       "direction": "DOWN",
-      "confidence": 0.5989,
-      "range_low": 44126.66,
-      "range_high": 47960.17
+      "confidence": 0.5958,
+      "range_low": 46924.39,
+      "range_high": 51237.49
     },
     "y7": {
-      "target_date": "2026-12-15",
-      "predicted_log_return": -0.094236,
-      "predicted_price": 43032.56,
-      "price_change_pct": -9.4236,
+      "target_date": "2026-12-16",
+      "predicted_log_return": -0.094912,
+      "predicted_price": 45863.7,
+      "price_change_pct": -9.4912,
       "direction": "DOWN",
-      "confidence": 0.8394,
-      "range_low": 38542.16,
-      "range_high": 48046.12
+      "confidence": 0.8238,
+      "range_low": 40827.2,
+      "range_high": 51521.51
     },
     "y30": {
-      "target_date": "2027-01-07",
-      "predicted_log_return": -0.101539,
-      "predicted_price": 42719.44,
-      "price_change_pct": -10.1539,
+      "target_date": "2027-01-08",
+      "predicted_log_return": -0.100124,
+      "predicted_price": 45625.3,
+      "price_change_pct": -10.0124,
       "direction": "DOWN",
-      "confidence": 0.8657,
-      "range_low": 34005.06,
-      "range_high": 53667.02
+      "confidence": 0.8416,
+      "range_low": 35860.83,
+      "range_high": 58048.51
     }
   },
   "signal": {
