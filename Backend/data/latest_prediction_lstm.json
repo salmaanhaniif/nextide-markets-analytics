@@ -1,47 +1,47 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T05:03:44Z",
+    "generated_at": "2026-12-19T04:56:07Z",
     "model_version": "unknown",
     "model_id": "lstm",
-    "data_as_of": "2026-12-17"
+    "data_as_of": "2026-12-18"
   },
   "current": {
-    "price": 44774.6,
-    "fng_score": -0.84,
+    "price": 45700.1,
+    "fng_score": -0.8,
     "fng_label": "Extreme Fear",
     "nlp_sentiment": 0.2076,
     "nlp_status": "fallback_7d_avg"
   },
   "predictions": {
     "y1": {
-      "target_date": "2026-12-18",
-      "predicted_log_return": -0.021947,
-      "predicted_price": 43802.65,
-      "price_change_pct": -2.1947,
+      "target_date": "2026-12-19",
+      "predicted_log_return": -0.019511,
+      "predicted_price": 44817.09,
+      "price_change_pct": -1.9511,
       "direction": "DOWN",
-      "confidence": 0.574,
-      "range_low": 41896.25,
-      "range_high": 45795.8
+      "confidence": 0.5654,
+      "range_low": 42855.0,
+      "range_high": 46869.0
     },
     "y7": {
-      "target_date": "2026-12-24",
-      "predicted_log_return": -0.091938,
-      "predicted_price": 40841.68,
-      "price_change_pct": -9.1938,
+      "target_date": "2026-12-25",
+      "predicted_log_return": -0.09258,
+      "predicted_price": 41659.14,
+      "price_change_pct": -9.258,
       "direction": "DOWN",
-      "confidence": 0.8099,
-      "range_low": 36305.61,
-      "range_high": 45944.48
+      "confidence": 0.8102,
+      "range_low": 37005.93,
+      "range_high": 46897.44
     },
     "y30": {
-      "target_date": "2027-01-16",
-      "predicted_log_return": -0.102466,
-      "predicted_price": 40413.96,
-      "price_change_pct": -10.2466,
+      "target_date": "2027-01-17",
+      "predicted_log_return": -0.10222,
+      "predicted_price": 41259.48,
+      "price_change_pct": -10.222,
       "direction": "DOWN",
-      "confidence": 0.8454,
-      "range_low": 31672.52,
-      "range_high": 51567.99
+      "confidence": 0.8425,
+      "range_low": 32287.54,
+      "range_high": 52724.49
     }
   },
   "signal": {
