@@ -1,47 +1,47 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T04:45:49Z",
+    "generated_at": "2026-12-21T05:18:04Z",
     "model_version": "unknown",
     "model_id": "lstm",
-    "data_as_of": "2026-12-19"
+    "data_as_of": "2026-12-20"
   },
   "current": {
-    "price": 47040.6,
-    "fng_score": -0.76,
+    "price": 46404.9,
+    "fng_score": -0.74,
     "fng_label": "Extreme Fear",
     "nlp_sentiment": 0.2076,
     "nlp_status": "fallback_7d_avg"
   },
   "predictions": {
     "y1": {
-      "target_date": "2026-12-20",
-      "predicted_log_return": -0.01642,
-      "predicted_price": 46274.51,
-      "price_change_pct": -1.642,
+      "target_date": "2026-12-21",
+      "predicted_log_return": -0.013699,
+      "predicted_price": 45773.53,
+      "price_change_pct": -1.3699,
       "direction": "DOWN",
-      "confidence": 0.5543,
-      "range_low": 44223.97,
-      "range_high": 48420.13
+      "confidence": 0.546,
+      "range_low": 43775.72,
+      "range_high": 47862.51
     },
     "y7": {
-      "target_date": "2026-12-26",
-      "predicted_log_return": -0.092523,
-      "predicted_price": 42883.54,
-      "price_change_pct": -9.2523,
+      "target_date": "2026-12-27",
+      "predicted_log_return": -0.091981,
+      "predicted_price": 42326.93,
+      "price_change_pct": -9.1981,
       "direction": "DOWN",
-      "confidence": 0.8062,
-      "range_low": 38037.45,
-      "range_high": 48347.05
+      "confidence": 0.8092,
+      "range_low": 37613.11,
+      "range_high": 47631.51
     },
     "y30": {
-      "target_date": "2027-01-18",
-      "predicted_log_return": -0.100754,
-      "predicted_price": 42532.03,
-      "price_change_pct": -10.0754,
+      "target_date": "2027-01-19",
+      "predicted_log_return": -0.101824,
+      "predicted_price": 41912.37,
+      "price_change_pct": -10.1824,
       "direction": "DOWN",
-      "confidence": 0.8334,
-      "range_low": 33181.94,
-      "range_high": 54516.81
+      "confidence": 0.8423,
+      "range_low": 32823.7,
+      "range_high": 53517.64
     }
   },
   "signal": {
