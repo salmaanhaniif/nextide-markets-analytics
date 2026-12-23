@@ -1,53 +1,53 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T06:33:24Z",
+    "generated_at": "2026-12-23T05:49:41Z",
     "model_version": "unknown",
     "model_id": "lstm",
-    "data_as_of": "2026-12-21"
+    "data_as_of": "2026-12-22"
   },
   "current": {
-    "price": 44995.7,
-    "fng_score": -0.72,
+    "price": 47965.6,
+    "fng_score": -0.76,
     "fng_label": "Extreme Fear",
     "nlp_sentiment": 0.2076,
     "nlp_status": "fallback_7d_avg"
   },
   "predictions": {
     "y1": {
-      "target_date": "2026-12-22",
-      "predicted_log_return": -0.013217,
-      "predicted_price": 44404.92,
-      "price_change_pct": -1.3217,
+      "target_date": "2026-12-23",
+      "predicted_log_return": -0.015976,
+      "predicted_price": 47205.39,
+      "price_change_pct": -1.5976,
       "direction": "DOWN",
-      "confidence": 0.5446,
-      "range_low": 42473.97,
-      "range_high": 46423.65
+      "confidence": 0.5519,
+      "range_low": 45073.99,
+      "range_high": 49437.58
     },
     "y7": {
-      "target_date": "2026-12-28",
-      "predicted_log_return": -0.091956,
-      "predicted_price": 41042.63,
-      "price_change_pct": -9.1956,
+      "target_date": "2026-12-29",
+      "predicted_log_return": -0.093181,
+      "predicted_price": 43698.03,
+      "price_change_pct": -9.3181,
       "direction": "DOWN",
-      "confidence": 0.8102,
-      "range_low": 36488.03,
-      "range_high": 46165.76
+      "confidence": 0.8025,
+      "range_low": 38669.91,
+      "range_high": 49379.92
     },
     "y30": {
-      "target_date": "2027-01-20",
-      "predicted_log_return": -0.103967,
-      "predicted_price": 40552.59,
-      "price_change_pct": -10.3967,
+      "target_date": "2027-01-21",
+      "predicted_log_return": -0.104507,
+      "predicted_price": 43205.91,
+      "price_change_pct": -10.4507,
       "direction": "DOWN",
-      "confidence": 0.8508,
-      "range_low": 31787.98,
-      "range_high": 51733.78
+      "confidence": 0.8393,
+      "range_low": 33545.89,
+      "range_high": 55647.68
     }
   },
   "signal": {
     "action": "HOLD",
     "strength": "LOW_CONFIDENCE",
-    "reasoning": "Model confidence 54% below threshold \u2014 waiting for clearer signal"
+    "reasoning": "Model confidence 55% below threshold \u2014 waiting for clearer signal"
   },
   "key_drivers": [
     {
