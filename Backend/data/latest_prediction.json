@@ -1,47 +1,47 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T05:49:38Z",
+    "generated_at": "2026-12-24T05:53:45Z",
     "model_version": "unknown",
     "model_id": "xgboost",
-    "data_as_of": "2026-12-22"
+    "data_as_of": "2026-12-23"
   },
   "current": {
-    "price": 47965.6,
-    "fng_score": -0.76,
+    "price": 47004.6,
+    "fng_score": -0.8,
     "fng_label": "Extreme Fear",
     "nlp_sentiment": 0.2076,
     "nlp_status": "fallback_7d_avg"
   },
   "predictions": {
     "y1": {
-      "target_date": "2026-12-23",
-      "predicted_log_return": -0.013081,
-      "predicted_price": 47342.25,
-      "price_change_pct": -1.3081,
+      "target_date": "2026-12-24",
+      "predicted_log_return": -0.013452,
+      "predicted_price": 46376.55,
+      "price_change_pct": -1.3452,
       "direction": "DOWN",
-      "confidence": 0.5425,
-      "range_low": 45204.67,
-      "range_high": 49580.91
+      "confidence": 0.5437,
+      "range_low": 44281.67,
+      "range_high": 48570.54
     },
     "y7": {
-      "target_date": "2026-12-29",
-      "predicted_log_return": -0.077263,
-      "predicted_price": 44399.2,
-      "price_change_pct": -7.7263,
+      "target_date": "2026-12-30",
+      "predicted_log_return": -0.06205,
+      "predicted_price": 44176.63,
+      "price_change_pct": -6.205,
       "direction": "DOWN",
-      "confidence": 0.7508,
-      "range_low": 39290.4,
-      "range_high": 50172.27
+      "confidence": 0.7014,
+      "range_low": 39091.34,
+      "range_high": 49923.45
     },
     "y30": {
-      "target_date": "2027-01-21",
+      "target_date": "2027-01-22",
       "predicted_log_return": 0.015952,
-      "predicted_price": 48736.87,
+      "predicted_price": 47760.42,
       "price_change_pct": 1.5952,
       "direction": "UP",
       "confidence": 0.5518,
-      "range_low": 37840.23,
-      "range_high": 62771.35
+      "range_low": 37077.96,
+      "range_high": 61520.58
     }
   },
   "signal": {
@@ -77,7 +77,7 @@
     }
   ],
   "model_health": {
-    "rolling_da_14d": 0.5714,
+    "rolling_da_14d": 0.5,
     "status": "good"
   }
 }
