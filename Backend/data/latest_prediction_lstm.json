@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T05:39:57Z",
+    "generated_at": "2026-12-27T05:30:10Z",
     "model_version": "unknown",
     "model_id": "lstm",
-    "data_as_of": "2026-12-25"
+    "data_as_of": "2026-12-26"
   },
   "current": {
-    "price": 49864.7,
+    "price": 49298.1,
     "fng_score": -0.7,
     "fng_label": "Extreme Fear",
     "nlp_sentiment": 0.2076,
@@ -14,34 +14,34 @@
   },
   "predictions": {
     "y1": {
-      "target_date": "2026-12-26",
-      "predicted_log_return": -0.016587,
-      "predicted_price": 49044.4,
-      "price_change_pct": -1.6587,
+      "target_date": "2026-12-27",
+      "predicted_log_return": -0.015404,
+      "predicted_price": 48544.54,
+      "price_change_pct": -1.5404,
       "direction": "DOWN",
-      "confidence": 0.5527,
-      "range_low": 46783.28,
-      "range_high": 51414.8
+      "confidence": 0.549,
+      "range_low": 46307.37,
+      "range_high": 50889.79
     },
     "y7": {
-      "target_date": "2027-01-01",
-      "predicted_log_return": -0.091529,
-      "predicted_price": 45503.29,
-      "price_change_pct": -9.1529,
+      "target_date": "2027-01-02",
+      "predicted_log_return": -0.089977,
+      "predicted_price": 45056.11,
+      "price_change_pct": -8.9977,
       "direction": "DOWN",
-      "confidence": 0.7909,
-      "range_low": 40161.34,
-      "range_high": 51555.78
+      "confidence": 0.7861,
+      "range_low": 39768.71,
+      "range_high": 51046.49
     },
     "y30": {
-      "target_date": "2027-01-24",
-      "predicted_log_return": -0.100321,
-      "predicted_price": 45104.96,
-      "price_change_pct": -10.0321,
+      "target_date": "2027-01-25",
+      "predicted_log_return": -0.100614,
+      "predicted_price": 44579.39,
+      "price_change_pct": -10.0614,
       "direction": "DOWN",
-      "confidence": 0.8188,
-      "range_low": 34829.57,
-      "range_high": 58411.8
+      "confidence": 0.8199,
+      "range_low": 34427.4,
+      "range_high": 57725.0
     }
   },
   "signal": {
