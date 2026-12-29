@@ -21586,6 +21586,91 @@
       "rolling_da_14d": 0.5714,
       "status": "good"
     },
+    "actual_direction_y1": "DOWN",
+    "actual_price_y1": 48968.4
+  },
+  {
+    "meta": {
+      "generated_at": "2026-12-29T06:56:28Z",
+      "model_version": "unknown",
+      "model_id": "xgboost",
+      "data_as_of": "2026-12-28"
+    },
+    "current": {
+      "price": 48968.4,
+      "fng_score": -0.74,
+      "fng_label": "Extreme Fear",
+      "nlp_sentiment": 0.2076,
+      "nlp_status": "fallback_7d_avg"
+    },
+    "predictions": {
+      "y1": {
+        "target_date": "2026-12-29",
+        "predicted_log_return": -0.024638,
+        "predicted_price": 47776.65,
+        "price_change_pct": -2.4638,
+        "direction": "DOWN",
+        "confidence": 0.5783,
+        "range_low": 45574.71,
+        "range_high": 50084.99
+      },
+      "y7": {
+        "target_date": "2027-01-04",
+        "predicted_log_return": -0.100989,
+        "predicted_price": 44264.62,
+        "price_change_pct": -10.0989,
+        "direction": "DOWN",
+        "confidence": 0.821,
+        "range_low": 39069.74,
+        "range_high": 50150.24
+      },
+      "y30": {
+        "target_date": "2027-01-27",
+        "predicted_log_return": 0.015952,
+        "predicted_price": 49755.79,
+        "price_change_pct": 1.5952,
+        "direction": "UP",
+        "confidence": 0.5507,
+        "range_low": 38424.25,
+        "range_high": 64429.09
+      }
+    },
+    "signal": {
+      "action": "HOLD",
+      "strength": "LOW_CONFIDENCE",
+      "reasoning": "Model confidence 58% below threshold \u2014 waiting for clearer signal"
+    },
+    "key_drivers": [
+      {
+        "feature": "pca_components",
+        "importance": 0.6467,
+        "label": "Technical Pattern (PCA)"
+      },
+      {
+        "feature": "fng_30d_avg",
+        "importance": 0.08447,
+        "label": "Sentiment 30-Day Avg"
+      },
+      {
+        "feature": "fng_7d_avg",
+        "importance": 0.07685,
+        "label": "Sentiment 7-Day Avg"
+      },
+      {
+        "feature": "fng_score",
+        "importance": 0.07367,
+        "label": "Fear & Greed Score"
+      },
+      {
+        "feature": "fng_momentum",
+        "importance": 0.06143,
+        "label": "Sentiment Momentum"
+      }
+    ],
+    "model_health": {
+      "rolling_da_14d": 0.5714,
+      "status": "good"
+    },
     "actual_direction_y1": null,
     "actual_price_y1": null
   }
