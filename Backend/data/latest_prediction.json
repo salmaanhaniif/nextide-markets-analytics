@@ -1,53 +1,53 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T06:56:28Z",
+    "generated_at": "2026-12-30T06:00:04Z",
     "model_version": "unknown",
     "model_id": "xgboost",
-    "data_as_of": "2026-12-28"
+    "data_as_of": "2026-12-29"
   },
   "current": {
-    "price": 48968.4,
-    "fng_score": -0.74,
+    "price": 48023.0,
+    "fng_score": -0.76,
     "fng_label": "Extreme Fear",
     "nlp_sentiment": 0.2076,
     "nlp_status": "fallback_7d_avg"
   },
   "predictions": {
     "y1": {
-      "target_date": "2026-12-29",
-      "predicted_log_return": -0.024638,
-      "predicted_price": 47776.65,
-      "price_change_pct": -2.4638,
+      "target_date": "2026-12-30",
+      "predicted_log_return": -0.022403,
+      "predicted_price": 46959.1,
+      "price_change_pct": -2.2403,
       "direction": "DOWN",
-      "confidence": 0.5783,
-      "range_low": 45574.71,
-      "range_high": 50084.99
+      "confidence": 0.5713,
+      "range_low": 44797.23,
+      "range_high": 49225.29
     },
     "y7": {
-      "target_date": "2027-01-04",
-      "predicted_log_return": -0.100989,
-      "predicted_price": 44264.62,
-      "price_change_pct": -10.0989,
+      "target_date": "2027-01-05",
+      "predicted_log_return": -0.08154,
+      "predicted_price": 44262.6,
+      "price_change_pct": -8.154,
       "direction": "DOWN",
-      "confidence": 0.821,
-      "range_low": 39069.74,
-      "range_high": 50150.24
+      "confidence": 0.7595,
+      "range_low": 39073.49,
+      "range_high": 50140.84
     },
     "y30": {
-      "target_date": "2027-01-27",
+      "target_date": "2027-01-28",
       "predicted_log_return": 0.015952,
-      "predicted_price": 49755.79,
+      "predicted_price": 48795.19,
       "price_change_pct": 1.5952,
       "direction": "UP",
-      "confidence": 0.5507,
-      "range_low": 38424.25,
-      "range_high": 64429.09
+      "confidence": 0.5508,
+      "range_low": 37693.47,
+      "range_high": 63166.67
     }
   },
   "signal": {
     "action": "HOLD",
     "strength": "LOW_CONFIDENCE",
-    "reasoning": "Model confidence 58% below threshold \u2014 waiting for clearer signal"
+    "reasoning": "Model confidence 57% below threshold \u2014 waiting for clearer signal"
   },
   "key_drivers": [
     {
