@@ -1,47 +1,47 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T06:00:06Z",
+    "generated_at": "2026-12-31T06:01:01Z",
     "model_version": "unknown",
     "model_id": "lstm",
-    "data_as_of": "2026-12-29"
+    "data_as_of": "2026-12-30"
   },
   "current": {
-    "price": 48023.0,
-    "fng_score": -0.76,
+    "price": 49944.1,
+    "fng_score": -0.8,
     "fng_label": "Extreme Fear",
     "nlp_sentiment": 0.2076,
     "nlp_status": "fallback_7d_avg"
   },
   "predictions": {
     "y1": {
-      "target_date": "2026-12-30",
-      "predicted_log_return": -0.015374,
-      "predicted_price": 47290.34,
-      "price_change_pct": -1.5374,
+      "target_date": "2026-12-31",
+      "predicted_log_return": -0.017357,
+      "predicted_price": 49084.72,
+      "price_change_pct": -1.7357,
       "direction": "DOWN",
-      "confidence": 0.5489,
-      "range_low": 45113.22,
-      "range_high": 49572.52
+      "confidence": 0.5544,
+      "range_low": 46789.29,
+      "range_high": 51492.76
     },
     "y7": {
-      "target_date": "2027-01-05",
-      "predicted_log_return": -0.085578,
-      "predicted_price": 44084.25,
-      "price_change_pct": -8.5578,
+      "target_date": "2027-01-06",
+      "predicted_log_return": -0.084436,
+      "predicted_price": 45900.13,
+      "price_change_pct": -8.4436,
       "direction": "DOWN",
-      "confidence": 0.7724,
-      "range_low": 38916.05,
-      "range_high": 49938.81
+      "confidence": 0.7645,
+      "range_low": 40437.35,
+      "range_high": 52100.9
     },
     "y30": {
-      "target_date": "2027-01-28",
-      "predicted_log_return": -0.107303,
-      "predicted_price": 43136.81,
-      "price_change_pct": -10.7303,
+      "target_date": "2027-01-29",
+      "predicted_log_return": -0.106792,
+      "predicted_price": 44885.37,
+      "price_change_pct": -10.6792,
       "direction": "DOWN",
-      "confidence": 0.8415,
-      "range_low": 33322.46,
-      "range_high": 55841.74
+      "confidence": 0.8345,
+      "range_low": 34528.63,
+      "range_high": 58348.6
     }
   },
   "signal": {
